@@ -1,4 +1,12 @@
 
+## v1.4.1
+### 24th December 2026
+* **Wishlists** are now out of beta, and also include:
+   * Icon linking from a rating so you can add a wishlist entry for an act you'd like to see again when scoring it
+* Hold down the Save button when adding a rating to **add another** with similar information
+* Choosing an event shows the **soonest events first** (not just those in the next week)
+* Improvements to representation of **snoozed alerts**
+
 ## v1.4.0
 ### 3rd November 2026
 * By popular demand: **wishlists** (beta):
